@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Segunda Guerra Mundial</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background: #121212;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #1f1f1f;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #8b0000;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #ff4c4c;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: #1e1e1e;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+
+        h2 {
+            color: #ff4c4c;
+        }
+
+        button {
+            background-color: #8b0000;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #a30000;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌍 Blog: Segunda Guerra Mundial</h1>
+    <p>Explora uno de los conflictos más importantes de la historia</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>📌 Introducción</h2>
+        <p>
+            La Segunda Guerra Mundial fue un conflicto global que se desarrolló entre 1939 y 1945. 
+            Involucró a la mayoría de las naciones del mundo, organizadas en dos grandes alianzas: 
+            los Aliados y las Potencias del Eje. Fue la guerra más devastadora de la historia.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>⚔️ Causas principales</h2>
+        <ul>
+            <li>Consecuencias del Tratado de Versalles</li>
+            <li>Ascenso de regímenes totalitarios</li>
+            <li>Expansión territorial de Alemania, Italia y Japón</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>🔥 Eventos importantes</h2>
+        <p id="evento">Haz clic para ver un evento histórico</p>
+        <button onclick="mostrarEvento()">Ver evento</button>
+    </div>
+
+    <div class="card">
+        <h2>🕰️ Línea del tiempo</h2>
+        <button onclick="toggleTimeline()">Mostrar/Ocultar</button>
+        <div id="timeline" class="hidden">
+            <p><strong>1939:</strong> Alemania invade Polonia</p>
+            <p><strong>1941:</strong> Japón ataca Pearl Harbor</p>
+            <p><strong>1944:</strong> Desembarco de Normandía (Día D)</p>
+            <p><strong>1945:</strong> Fin de la guerra</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>📊 Impacto</h2>
+        <p>
+            La guerra dejó más de 70 millones de muertos y cambió completamente el orden mundial. 
+            Dio origen a la Guerra Fría y a nuevas organizaciones internacionales como la ONU.
+        </p>
+    </div>
+
+</div>
+
+<script>
+    const eventos = [
+        "1939: Alemania invade Polonia y comienza la guerra.",
+        "1941: Japón ataca Pearl Harbor, involucrando a Estados Unidos.",
+        "1942-1943: Batalla de Stalingrado, punto de inflexión.",
+        "1944: Día D, los Aliados desembarcan en Normandía.",
+        "1945: Bombas atómicas en Hiroshima y Nagasaki."
+    ];
+
+    function mostrarEvento() {
+        const random = Math.floor(Math.random() * eventos.length);
+        document.getElementById('evento').textContent = eventos[random];
+    }
+
+    function toggleTimeline() {
+        document.getElementById('timeline').classList.toggle('hidden');
+    }
+</script>
+
+</body>
+</html>
+
